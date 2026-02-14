@@ -1,0 +1,46 @@
+{
+  "images": [
+    {
+      "id": "mqlKz6qnafk",
+      "name": "entryway",
+      "topic": "interior-design",
+      "slug": "a-hallway-with-a-bench-and-a-mirror",
+      "path": "images/entryway.jpg"
+    },
+    {
+      "id": "1Uw-a7Os5rk",
+      "name": "dining",
+      "topic": "interior-design",
+      "slug": "a-dining-room-with-a-table-and-chairs",
+      "path": "images/dining.jpg"
+    },
+    {
+      "id": "OPiEIr8xOo0",
+      "name": "bedroom",
+      "topic": "interior-design",
+      "slug": "a-bed-sitting-next-to-a-window-in-a-bedroom",
+      "path": "images/bedroom.jpg"
+    },
+    {
+      "id": "bZeuE3F8730",
+      "name": "workspace",
+      "topic": "interior-design",
+      "slug": "a-wooden-desk-with-a-laptop-on-top-of-it",
+      "path": "images/workspace.jpg"
+    },
+    {
+      "id": "z-76AW2WfEk",
+      "name": "kitchen",
+      "topic": "interior-design",
+      "slug": "a-living-room-filled-with-furniture-and-a-dining-room-table",
+      "path": "images/kitchen.jpg"
+    },
+    {
+      "id": "stE705s_zO0",
+      "name": "bathroom",
+      "topic": "interior-design",
+      "slug": "a-bathroom-with-a-sink-toilet-and-mirror",
+      "path": "images/bathroom.jpg"
+    }
+  ]
+}

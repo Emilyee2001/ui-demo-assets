@@ -1,0 +1,14 @@
+{
+  "demo": {
+    "card-stack-v1": {
+      "type": "demo",
+      "title": "Card Stack Demo",
+      "description": "Image set for card stacking animation UI demo.",
+      "tags": [
+        "card-stack",
+        "animation",
+        "ui"
+      ]
+    }
+  }
+}
