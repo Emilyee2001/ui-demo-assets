@@ -9,6 +9,26 @@
         "animation",
         "ui"
       ]
+    },
+    "horizontal-scroll-v1": {
+      "type": "demo",
+      "title": "Horizontal Scroll Demo",
+      "description": "Image set for horizontal scroll and marquee animation UI demo.",
+      "tags": [
+        "horizontal-scroll",
+        "animation",
+        "ui"
+      ]
+    },
+    "slideshow-v1": {
+      "type": "demo",
+      "title": "slideshow effect Demo",
+      "description": "Image set for slideshow effect animation UI demo.",
+      "tags": [
+        "slideshow",
+        "animation",
+        "ui"
+      ]
     }
   }
 }
